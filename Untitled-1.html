@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Yehezkiel Raditya Setyo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">MyPortfolio.</a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Buka menu">☰</button>
+
+        <div class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#certificates">Certificates</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <button id="themeToggle" class="theme-btn"
+                aria-label="Ganti tema">🌙</button>
+    </nav>
+</header>
+
+<main>
+
+    <!-- HOME -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="greeting">HALO, SELAMAT DATANG!</p>
+            <h1>Saya <span>Yehezkiel Raditya Setyo</span></h1>
+            <h2>Saya siswa kelas 10 Pengembangan Perangkat Lunak dan Gim</h2>
+            <p>
+                Saya tertarik dengan dunia teknologi, pemrograman,
+                pengembangan website, dan pembuatan game.
+                Selamat datang di website portofolio saya.
+            </p>
+
+            <a href="#projects" class="btn">Lihat Proyek</a>
+            <a href="#contact" class="btn outline">Hubungi Saya</a>
+        </div>
+
+        <div class="profile">
+            <img src="assets/Foto Yehezkiel.jpeg"
+                 alt="Foto profil saya">
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <h2 class="section-title">Tentang Saya</h2>
+
+        <div class="about-content">
+            <p>
+                Halo! Nama saya Yehezkiel Raditya Setyo. Saya merupakan siswa kelas 10
+                jurusan Pengembangan Perangkat Lunak dan Gim (PPLG).
+                Saya memiliki ketertarikan dalam mempelajari teknologi,
+                desain antarmuka, dan pemrograman.
+            </p>
+
+            <p>
+                Saya senang mempelajari hal baru, mencoba membuat
+                proyek sederhana, dan mengembangkan kemampuan
+                untuk menjadi seorang Programmer
+            </p>
+
+            <p><b>Pendidikan:</b> Smkn 2 Banjarmasin Kelas 10 PPLG </p>
+            <p><b>Minat:</b> Web Development, UI/UX, Game Development</p>
+            <p><b>Tujuan:</b> Menjadi pengembang perangkat lunak.</p>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+        <h2 class="section-title">Keahlian Saya</h2>
+
+        <div class="card-container">
+            <div class="card">
+                <h3>Visual Code Studio</h3>
+                <p>Dasar pemrograman pembuatan website.</p>
+            </div>
+
+            <div class="card">
+                <h3>Scratch</h3>
+                <p>Pembuatan program dan game sederhana.</p>
+            </div>
+
+            <div class="card">
+                <h3>Mendesain UI/UX</h3>
+                <p>Mendesain Dan Struktur Dicanva</p>
+            </div>
+
+            <div class="card">
+                <h3>Manajemen Waktu</h3>
+                <p>Mengatur Waktu Agar Cepat Selesai.</p>
+            </div>
+
+            <div class="card">
+                <h3>Kerja Sama</h3>
+                <p>Mampu bekerja bersama dalam kelompok.</p>
+            </div>
+
+            <div class="card">
+                <h3>Pemecahan Masalah</h3>
+                <p>Berusaha mencari solusi dari suatu masalah.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+        <h2 class="section-title">Proyek Saya</h2>
+
+        <input type="search" id="projectSearch"
+               placeholder="Cari nama proyek...">
+
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">Semua</button>
+            <button class="filter-btn" data-filter="web">Web</button>
+            <button class="filter-btn" data-filter="game">Game</button>
+            <button class="filter-btn" data-filter="design">Design</button>
+        </div>
+
+        <div class="card-container" id="projectList">
+
+            <article class="card project-card" data-category="web">
+                <img src="assets/hasil proyek website.png" alt="Proyek website">
+                <h3>Membuat Website</h3>
+                <p>Membangun Website toko game untuk membeli game Saya dari Scratch</p>
+                
+                <p><b>Teknologi:</b>Visual Game Studio</p>
+                <p><b>Peran:</b> Pengembang website</p>
+                <details>
+                    <summary>Detail Proyek</summary>
+                    <p>Proyek ini dibuat untuk mempelajari membuat coding, struktur
+                       website, dan desain antarmuka.</p>
+                    <p><b>Tantangan:</b> Upload Foto Diwebsite</p>
+                    <p><b>Solusi:</b> Tambahkan Folder assets untuk meupload Foto.</p>
+                    <p><b>Hasil:</b> Website Toko Game yang dapat
+                       dibuka melalui browser.</p>
+                </details>
+            </article>
+
+            <article class="card project-card" data-category="game">
+                <img src="assets/hasil proyek scratch.png" alt="Proyek game">
+                <h3>Ambilkan Angka</h3>
+                <p>Game Sederhana Yang cuma Ambilkan Angka Diatas Dan Taruh Dibowl</p>
+                   
+                <p><b>Teknologi:</b> Scratch</p>
+                <p><b>Peran:</b> Programmer</p>
+                <details>
+                    <summary>Detail Proyek</summary>
+                    <p><b>Tujuan:</b> Melatih Anak anak Belajar Berhitung</p>
+                    <p><b>Tantangan:</b>Cara Angka Berfungsi Dengan Baik</p>
+                    <p><B>Solusi:</B>Menggunakan Kode Variable</p>
+                    <p><B>Hasil:</B>Game ambilkan angka bisa berjalan dengan baik</p>                                              
+                
+                </details>
+            </article>
+
+            <article class="card project-card" data-category="design">
+                <img src="assets/hasil proyek canva.png" alt="Proyek desain">
+                <h3>Mendesain Dicanva</h3>
+                <p>Mendesain dan Menulis Kata.</p>
+                <p><b>Teknologi:</b>Canva</p>
+                <p><b>Peran:</b> UI/UX Designer</p>
+                <details>
+                    <summary>Detail Proyek</summary>
+                    <p>Mendesain kata, foto, dan pada warna background</p>
+                    <P><B>Tantangan:</B>Memilih design background ditemplate</P>
+                    <p><B>Solusi:</B>Memutuskan memilih sendiri dan background putih agak hitam</p>
+                    <p><B>Hasil:</B>design dan kata sudah jadi</p>   
+                </details>
+            </article>
+
+        </div>
+        <p id="noProjects" hidden>Proyek tidak ditemukan.</p>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+        <h2 class="section-title">Pengalaman dan Aktivitas</h2>
+
+        <div class="card">
+            <h3>Pengalaman Belajar PPLG</h3>
+            <p>Periode: 2026 - Sekarang</p>
+            <p>Mempelajari dasar pemrograman, pembuatan website,
+               mengolah kata, dan pengembangan proyek.</p>
+        </div>
+
+        <div class="card">
+            <h3>Proyek Kelompok Sekolah</h3>
+            <p>Periode: Sesuaikan dengan kegiatan</p>
+            <p>Berpartisipasi dalam pengerjaan tugas dan
+               proyek kelompok bersama teman.</p>
+        </div>
+    </section>
+
+    <section id="education" class="section">
+
+    <h2 class="section-title">
+        Pendidikan Saya
+    </h2>
+
+    <div class="card">
+
+        <h3>SMKN 2 Banjarmasin</h3>
+
+        <p><b>Jurusan:</b>
+        Pengembangan Perangkat Lunak dan Gim (PPLG)</p>
+
+        <p><b>Kelas:</b> 10</p>
+
+        <p><b>Tahun:</b> 2026-sekarang</p>
+
+    
+
+    </div>
+
+</section>
+
+    <!-- CERTIFICATES -->
+    <section id="certificates" class="section">
+
+    <h2 class="section-title">
+        Sertifikat Saya
+    </h2>
+
+    <div class="card-container">
+
+        <div class="card certificate">
+            <img src="assets/Sertifikat Penghargaan Yehezkiel.png"
+                 alt="Sertifikat HTML">
+
+            <h3>HTML Fundamentals</h3>
+
+            <p>Sertifikat pembelajaran dasar HTML.</p>
+
+            <p><b>Penerbit:</b> Nama penyelenggara</p>
+
+            <a href="assets/Sertifikat Penghargaan Yehezkiel.png"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn">
+                Lihat Sertifikat
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+        <h2 class="section-title">Hubungi Saya</h2>
+
+        <p>
+            Terima kasih telah mengunjungi website portofolio saya.
+            Silakan hubungi saya melalui email.
+        </p>
+
+        <a href="mailto:kinasih.hanna@gmail.com@example.com" class="btn">
+            Kirim Email
+        </a>
+
+        <p>GitHub:
+            <a href="https://github.com/"
+               target="_blank" rel="noopener noreferrer">
+                Kunjungi GitHub
+            </a>
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Yehezkiel Raditya Setyo | Personal Portfolio</p>
+    <a href="#home">Kembali ke Atas ↑</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
